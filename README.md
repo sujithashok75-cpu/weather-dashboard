@@ -21,7 +21,11 @@ A responsive Weather Dashboard built using HTML, CSS and JavaScript.
 
 ## Live Website
 
-Will be added after GitHub Pages deployment.
+https://sujithashok75-cpu.github.io/weather-dashboard/
+
+## GitHub Repository
+
+https://github.com/sujithashok75-cpu/weather-dashboard
 
 ## Technologies Used
 
